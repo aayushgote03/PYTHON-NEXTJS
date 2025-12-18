@@ -4,6 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "fastapi-dev": "python -m uvicorn api.index:app --reload",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
